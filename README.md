@@ -56,6 +56,7 @@
 ## 在线观看（无需下载）
 
 - [Global Free TV](https://www.globalfreetv.com/) - 免费在线观看全球 4000+ 个 IPTV 频道，覆盖 150+ 个国家，无需注册，即开即看
+- [Free IPTV Player](https://freeiptvplayer.net/iptv-player/) - 免费的网页版 IPTV/M3U 播放器，支持粘贴 M3U/M3U8 直播源地址或上传本地播放列表文件，基础播放无需注册（含广告，提供可选登录/注册）
 
 ## Star History
 
