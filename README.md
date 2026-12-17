@@ -56,6 +56,7 @@
 ## 在线观看（无需下载）
 
 - [Global Free TV](https://www.globalfreetv.com/) - 免费在线观看全球 4000+ 个 IPTV 频道，覆盖 150+ 个国家，无需注册，即开即看
+- [Pultonaut](https://pultonaut.app/zh/live/) - 电视风格的网页播放器：基于 iptv-org 公开直播源，约 5000 个可用频道、覆盖 171 个国家；支持频道号、CH+/− 换台和部分频道的节目单，界面支持中文等 12 种语言，无需注册即可观看（另有 Android / Android TV 应用）
 
 ## Star History
 
